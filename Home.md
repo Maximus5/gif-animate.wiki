@@ -15,6 +15,8 @@ Codeproject article:
 * Set `Destination` and `Frame delay`;
 * Press `Create GIF` button.
 
+![Gif-Animate usage](https://github.com/Maximus5/gif-animate/wiki/Gif-Animate.gif)
+
 
 ## NGif License
 
